@@ -1,0 +1,389 @@
+<!DOCTYPE html>
+<html lang="ne">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>सशस्त्र प्रहरी जवान पाठ्यक्रम</title>
+    <!-- Load Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        /* Custom styles for better readability and a clean look */
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap');
+        
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f7f7f7;
+            color: #1a1a1a;
+        }
+
+        .section-card {
+            background-color: #ffffff;
+            border-radius: 1rem;
+            box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+            padding: 1.5rem;
+            margin-bottom: 2rem;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .section-card:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 15px 25px -5px rgba(0, 0, 0, 0.15);
+        }
+
+        .header-bg {
+            background-color: #004d40; /* Dark Teal/Green, reflecting APF professionalism */
+        }
+
+        .pass-cell {
+            background-color: #c8e6c9; /* Light Green */
+            color: #1b5e20; /* Dark Green Text */
+            font-weight: 600;
+        }
+
+        .fail-cell {
+            background-color: #ffcdd2; /* Light Red */
+            color: #c62828; /* Dark Red Text */
+            font-weight: 600;
+        }
+
+        /* Responsive Table Design */
+        .responsive-table th, .responsive-table td {
+            min-width: 80px;
+            white-space: normal;
+            border: 1px solid #e0e0e0;
+        }
+
+        .responsive-table {
+            width: 100%;
+            display: block;
+            overflow-x: auto;
+        }
+
+        /* Subtle Animation for Title */
+        @keyframes fadeInDown {
+            from { opacity: 0; transform: translateY(-20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        .animated-header {
+            animation: fadeInDown 0.8s ease-out;
+        }
+
+        /* List Styling */
+        .styled-list li {
+            margin-bottom: 0.5rem;
+            padding-left: 1.5rem;
+            position: relative;
+        }
+        .styled-list li::before {
+            content: '•';
+            color: #004d40;
+            font-weight: bold;
+            display: inline-block;
+            width: 1em;
+            margin-left: -1em;
+        }
+    </style>
+</head>
+
+<body>
+    <!-- Header Section -->
+    <header class="header-bg text-white shadow-xl">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-6">
+            <h1 class="text-xl sm:text-2xl font-bold text-center animated-header">नेपाल सरकार</h1>
+            <h2 class="text-lg sm:text-xl font-semibold text-center mt-1">गृह मन्त्रालय, सशस्त्र प्रहरी बल, नेपाल</h2>
+            <h3 class="text-md sm:text-lg text-center mt-2">
+                सशस्त्र प्रहरी जवान (साधारण समूह, साधारण उपसमूह) पदको खुला प्रतियोगितात्मक परीक्षाको पाठ्यक्रम र परीक्षा योजना (Examination Scheme) देहायबमोजिम ६ (छ) चरणमा विभाजन गरिएको छ ।
+            </h3>
+        </div>
+    </header>
+
+    <!-- Main Content Container -->
+    <main class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
+
+        <!-- Note on Progression -->
+        <div class="bg-yellow-100 border-l-4 border-yellow-500 text-yellow-800 p-4 mb-6 rounded-lg text-sm sm:text-base font-medium">
+            **नोट:** प्रत्येक चरणको परीक्षामा उत्तीर्ण हुने उम्मेदवारहरूलाई मात्र त्यसपछिका चरणको परीक्षामा सहभागी गराइनेछ ।
+        </div>
+
+        <!-- 1. First Phase: Initial Physical Test -->
+        <section class="section-card">
+            <h3 class="text-2xl font-extrabold text-[#004d40] mb-4 border-b-2 pb-2">१. प्रथम चरण: प्रारम्भिक शारीरिक परीक्षण</h3>
+            
+            <div class="overflow-x-auto responsive-table shadow-md rounded-lg">
+                <table class="min-w-full text-sm text-center">
+                    <thead>
+                        <tr class="bg-gray-700 text-white">
+                            <th rowspan="2" class="p-3">विवरण</th>
+                            <th colspan="2" class="p-3">पुरुष</th>
+                            <th colspan="2" class="p-3">महिला</th>
+                        </tr>
+                        <tr class="bg-gray-600 text-white">
+                            <th class="p-3">उत्तीर्ण</th>
+                            <th class="p-3">अनुत्तीर्ण</th>
+                            <th class="p-3">उत्तीर्ण</th>
+                            <th class="p-3">अनुत्तीर्ण</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td class="p-3 font-bold bg-gray-50">उचाइ</td>
+                            <td class="pass-cell p-3">कम्तीमा ६२ इन्च</td>
+                            <td class="fail-cell p-3">६२ इन्च भन्दा कम</td>
+                            <td class="pass-cell p-3">कम्तीमा ६० इन्च</td>
+                            <td class="fail-cell p-3">६० इन्च भन्दा कम</td>
+                        </tr>
+                        <tr>
+                            <td class="p-3 font-bold bg-gray-50">तौल</td>
+                            <td class="pass-cell p-3">कम्तीमा ५० कि.ग्रा.</td>
+                            <td class="fail-cell p-3">५० कि.ग्रा. भन्दा कम</td>
+                            <td class="pass-cell p-3">कम्तीमा ४२ कि.ग्रा.</td>
+                            <td class="fail-cell p-3">४२ कि.ग्रा. भन्दा कम</td>
+                        </tr>
+                        <tr>
+                            <td class="p-3 font-bold bg-gray-50">छाती</td>
+                            <td colspan="2" class="p-3">
+                                नफुलाउँदा कम्तीमा ३१ इन्च, फुलाउँदा कम्तीमा ३३ इन्च (कम्तीमा २ इन्च फुलाउनुपर्ने)।
+                            </td>
+                            <td colspan="2" class="p-3 bg-gray-100">
+                                नपर्ने
+                            </td>
+                        </tr>
+                        <tr>
+                            <td class="p-3 font-bold bg-gray-50">साधारण वियरिङ</td>
+                            <td colspan="4" class="p-3 text-left">
+                                <span class="font-bold text-[#c62828] block mb-1">वियरिङमा अनुत्तीर्ण हुने कारणहरू:</span>
+                                साधारण अङ्गभङ्ग/हातखुट्टा बाङ्गोटीङ्गो र औंलाहरू ठीक नभएको, घुँडा जोड्ने/टक्कर खाने (Knock Knee: दुवै खुट्टा जोडेर उभिँदा गोलीगाँठो बीच १० से.मि. भन्दा धेरै ग्याप हुनु) र घुँडा बाहिर जाने (Bow Leg: दुवै खुट्टा जोडेर उभिँदा घुँडाबीच ८ से.मि. भन्दा धेरै ग्याप हुनु) अथवा Rickets भई फाटिएको, धेरै चेप्टो पैताला (Flat Foot) भएको, प्रष्ट बोली नभएको र भकभके, लठ्याङरो, अस्वाभाविक रूपमा उबडखाबड दाँत वा दारा बाहिर निस्केको, एउटा बङ्गारा झरेको लिन सकिने तर अगाडिको दाँत झरेको वा धेरै ग्याप भएको वा किराले खाएको वा नक्कली दाँत हुन नहुने, २ वटाभन्दा बढी बङ्गारामा किराले खाएको, ढाड कुप्रो भएको, शरीर पूरा झुकाउन नसक्ने, जिउ कोल्टे परेको, दुबी भएको, एक तिहाईभन्दा बढी कपाल झरेको, फुलेको वा रंगाएको, उचाइअनुसार हुनुपर्ने तौलभन्दा बढी तौल भएको, आँखा डेढो भएको, रङ अन्धो (Colour Blind) भएको, शरीर मोटो तर हातखुट्टा झिनो देखिने, अनुहारमा $१ \times १$ से.मि. भन्दा ठूलो काटेको वा पोलेको वा अन्य कुनै किसिमका दागहरू भएको, (शरीरको घाँटीदेखि माथि, हातको कुमदेखि तलको भाग एवं खुट्टाको घुँडादेखि तलको भागमा ट्याटु मार्क हुन नहुनुका साथै अस्वभनीय नदेखिने), (शरीरमा $२.५ \times २.५$ से.मि. भन्दा ठूलो काटेको वा पोलेको वा अन्य कुनै किसिमको दागहरू भएको हुन नहुने), नशा फुल्ने वा भेरिकोज भेन (Varicose Vein) भएको ।
+                            </td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <!-- 2. Second Phase: Physical Endurance Test -->
+        <section class="section-card">
+            <h3 class="text-2xl font-extrabold text-[#004d40] mb-4 border-b-2 pb-2">२. द्वितीय चरण: शारीरिक सहिष्णुता परीक्षा</h3>
+
+            <div class="overflow-x-auto responsive-table shadow-md rounded-lg">
+                <table class="min-w-full text-sm text-center">
+                    <thead>
+                        <tr class="bg-gray-700 text-white">
+                            <th rowspan="2" class="p-3">विवरण</th>
+                            <th colspan="2" class="p-3">पुरुष</th>
+                            <th colspan="2" class="p-3">महिला</th>
+                        </tr>
+                        <tr class="bg-gray-600 text-white">
+                            <th class="p-3">उत्तीर्ण</th>
+                            <th class="p-3">अनुत्तीर्ण</th>
+                            <th class="p-3">उत्तीर्ण</th>
+                            <th class="p-3">अनुत्तीर्ण</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td class="p-3 font-bold bg-gray-50">३०० मिटर दौड</td>
+                            <td class="pass-cell p-3">४८ सेकेन्डसम्म</td>
+                            <td class="fail-cell p-3">४८ सेकेन्डभन्दा माथि</td>
+                            <td class="pass-cell p-3">५८ सेकेन्डसम्म</td>
+                            <td class="fail-cell p-3">५८ सेकेन्डभन्दा माथि</td>
+                        </tr>
+                        <tr>
+                            <td class="p-3 font-bold bg-gray-50">सिटअप</td>
+                            <td class="pass-cell p-3">कम्तीमा २० पटक</td>
+                            <td class="fail-cell p-3">२० पटकभन्दा कम</td>
+                            <td class="pass-cell p-3">कम्तीमा ७ पटक</td>
+                            <td class="fail-cell p-3">७ पटकभन्दा कम</td>
+                        </tr>
+                        <tr>
+                            <td class="p-3 font-bold bg-gray-50">पुसअप</td>
+                            <td class="pass-cell p-3">कम्तीमा २० पटक</td>
+                            <td class="fail-cell p-3">२० पटकभन्दा कम</td>
+                            <td class="pass-cell p-3">कम्तीमा ७ पटक</td>
+                            <td class="fail-cell p-3">७ पटकभन्दा कम</td>
+                        </tr>
+                        <tr>
+                            <td class="p-3 font-bold bg-gray-50">चिनअप</td>
+                            <td class="pass-cell p-3">कम्तीमा ७ पटक</td>
+                            <td class="fail-cell p-3">७ पटकभन्दा कम</td>
+                            <td class="pass-cell p-3">कम्तीमा २ पटक</td>
+                            <td class="fail-cell p-3">२ पटकभन्दा कम</td>
+                        </tr>
+                        <tr>
+                            <td class="p-3 font-bold bg-gray-50">३२०० मि. दौड</td>
+                            <td class="pass-cell p-3">१३ मिनेटसम्म</td>
+                            <td class="fail-cell p-3">१३ मिनेट भन्दा माथि</td>
+                            <td class="pass-cell p-3">१६ मिनेटसम्म</td>
+                            <td class="fail-cell p-3">१६ मिनेट भन्दा माथि</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <div class="bg-red-100 border-l-4 border-red-500 text-red-800 p-4 mt-6 rounded-lg text-sm sm:text-base font-medium">
+                **नोट:** कुनै एक इभेन्टमा **न्यूनतम उत्तीर्ण अङ्क** प्राप्त नगर्ने उम्मेदवारहरूलाई उत्तीर्ण गराइने छैन । द्वितीय चरणको शारीरिक सहिष्णुता परीक्षामा उत्तीर्ण भएका उम्मेदवारहरूलाई मात्र तृतीय चरणको विस्तृत स्वास्थ्य परीक्षणमा सम्मिलित गराइनेछ।
+            </div>
+        </section>
+
+        <!-- 3. Third Phase: Detailed Health Examination -->
+        <section class="section-card">
+            <h3 class="text-2xl font-extrabold text-[#004d40] mb-4 border-b-2 pb-2">३. तृतीय चरण: विस्तृत स्वास्थ्य परीक्षण</h3>
+            <p class="mb-4 text-gray-700 text-sm sm:text-base">
+                सशस्त्र प्रहरी सेवा आयोगद्वारा तोकिएको चिकित्सक तथा अस्पतालबाट निम्नानुसारको परीक्षण गरिनेछ :
+            </p>
+            <ol class="styled-list list-decimal ml-4 text-base sm:text-lg">
+                <li>General Personality Observation</li>
+                <li>Medical</li>
+                <li>General Physic (Surgical)</li>
+                <li>Dental</li>
+                <li>Eye Test (DV/CV - Distant Vision/Colour Vision)</li>
+                <li>ENT, BP (Blood Pressure)</li>
+                <li>Pregnancy (महिला उम्मेदवारका लागि मात्र)</li>
+            </ol>
+            <div class="bg-green-100 border-l-4 border-green-500 text-green-800 p-4 mt-6 rounded-lg text-sm sm:text-base font-medium">
+                **नोट:** तृतीय चरणको विस्तृत स्वास्थ्य परीक्षणबाट छनौट भएका उम्मेदवारहरूलाई मात्र चतुर्थ चरणको लिखित परीक्षामा सम्मिलित गराइनेछ ।
+            </div>
+        </section>
+
+        <!-- 4. Fourth Phase: Written Examination -->
+        <section class="section-card">
+            <h3 class="text-2xl font-extrabold text-[#004d40] mb-4 border-b-2 pb-2">४. चतुर्थ चरण: लिखित परीक्षा</h3>
+            
+            <div class="flex justify-between items-center mb-4 p-4 bg-gray-100 rounded-lg">
+                <h4 class="text-lg sm:text-xl font-semibold text-gray-800">पूर्णाङ्क: <span class="text-[#004d40]">१०० अङ्क</span></h4>
+                <h4 class="text-lg sm:text-xl font-semibold text-gray-800">उत्तीर्णाङ्क: <span class="text-[#004d40]">४० प्रतिशत</span></h4>
+                <h4 class="text-lg sm:text-xl font-semibold text-gray-800">समय: <span class="text-[#004d40]">३ घण्टा</span></h4>
+            </div>
+
+            <p class="mb-6 text-gray-700 text-sm sm:text-base">
+                सशस्त्र प्रहरी जवानका लागि निम्न विषयवस्तुबाट विषयगत तथा वस्तुगत बहुवैकल्पिक प्रश्नहरू सोधिनेछ ।
+            </p>
+
+            <!-- Subject 1: Nepali -->
+            <div class="mb-6">
+                <h4 class="text-xl font-bold text-gray-800 mb-2">विषय (क): नेपाली (३० अङ्क)</h4>
+                <ol class="styled-list list-decimal ml-4">
+                    <li>व्याकरण (नाम, सर्वनाम, विशेषण) परिभाषा, शब्द लेखन, खाली ठाउँ भर्ने</li>
+                    <li>नेपालीबाट अंग्रेजीमा अनुवाद (३ देखि ४ शब्दका वर्तमान कालका सामान्य अंग्रेजी वाक्य)</li>
+                    <li>स्वर वर्ण खाली ठाउँ भर्ने</li>
+                    <li>व्यञ्जन वर्ण खाली ठाउँ भर्ने</li>
+                    <li>निबन्ध लेखन</li>
+                    <li>चिठीपत्र लेखन</li>
+                </ol>
+            </div>
+
+            <!-- Subject 2: English -->
+            <div class="mb-6">
+                <h4 class="text-xl font-bold text-gray-800 mb-2">विषय (ख): अंग्रेजी (२० अङ्क)</h4>
+                <ol class="styled-list list-decimal ml-4">
+                    <li>Grammar (Noun, Pronoun, Article)</li>
+                    <li>Simple sentence translation English to Nepali (Present Tense, only 3 to 4 words)</li>
+                    <li>अंग्रेजी अक्षर खाली ठाउँ भर्ने</li>
+                </ol>
+            </div>
+
+            <!-- Subject 3: Mathematics -->
+            <div class="mb-6">
+                <h4 class="text-xl font-bold text-gray-800 mb-2">विषय (ग): गणित (२० अङ्क)</h4>
+                <ol class="styled-list list-decimal ml-4">
+                    <li>अङ्कलाई अक्षरमा लेख्ने (तीन अङ्क, चार अङ्क र पाँच अङ्क)</li>
+                    <li>साधारण जोड (दुई अङ्क शाब्दिक, तीन अङ्क र चार अङ्क अशाब्दिक)</li>
+                    <li>साधारण घटाउ (दुई अङ्क शाब्दिक, तीन अङ्क र चार अङ्क अशाब्दिक)</li>
+                    <li>साधारण गुणा (एक अङ्क, दुई अङ्क र तीन अङ्क) - अशाब्दिक</li>
+                    <li>साधारण भाग (एक अङ्क, दुई अङ्क र तीन अङ्क) - अशाब्दिक</li>
+                    <li>अङ्क खाली ठाउँ भर्ने (एकदेखि एक हजारसम्मका दुई खाली अङ्क)</li>
+                </ol>
+            </div>
+
+            <!-- Subject 4: Professional -->
+            <div class="mb-6">
+                <h4 class="text-xl font-bold text-gray-800 mb-2">विषय (घ): पेशासम्बन्धी (३० अङ्क)</h4>
+                <ol class="styled-list list-decimal ml-4">
+                    <li>सशस्त्र प्रहरी बल, नेपालको सामान्य परिचय 
+                        <ul class="list-disc ml-6 mt-1">
+                            <li>गृह मन्त्रालय, प्रधान कार्यालय, पद र दर्ज्यानी चिन्ह</li>
+                        </ul>
+                    </li>
+                    <li>सशस्त्र प्रहरी बल, नेपालको ऐन, २०५८ अन्तर्गत 
+                        <ul class="list-disc ml-6 mt-1">
+                            <li>सशस्त्र प्रहरी बल नेपालको सञ्चालन</li>
+                            <li>केन्द्रीय सुरक्षा समिति</li>
+                            <li>सशस्त्र प्रहरी सेवा आयोग</li>
+                            <li>सशस्त्र प्रहरी बल, नेपालको कर्तव्य र अधिकार</li>
+                        </ul>
+                    </li>
+                    <li>सशस्त्र प्रहरी बल, नेपालको नियमावली, २०७२ अन्तर्गत
+                        <ul class="list-disc ml-6 mt-1">
+                            <li>सशस्त्र प्रहरी बल, नेपालको सेवामा रहने समूह र श्रेणी</li>
+                            <li>सशस्त्र प्रहरी कर्मचारीले पालना गर्नुपर्ने आचरण</li>
+                            <li>सजाय र पुनरावेदन सम्बन्धी व्यवस्था</li>
+                            <li>बिदासम्बन्धी व्यवस्था</li>
+                        </ul>
+                    </li>
+                </ol>
+            </div>
+
+            <div class="bg-yellow-100 border-l-4 border-yellow-500 text-yellow-800 p-4 mt-6 rounded-lg text-sm sm:text-base font-medium">
+                **नोट:** लिखित परीक्षाको सेवासम्बन्धी खण्ड (घ) को वस्तुगत परीक्षा प्रणालीअन्तर्गत प्रत्येक गलत उत्तरवापत नियमानुसार **२० प्रतिशत अङ्क** कुल प्राप्त अङ्कबाट कट्टा गरिनेछ । तर, उत्तर नदिएको प्रश्न बापत अङ्क दिइने छैन र अङ्क कट्टि पनि गरिने छैन ।
+            </div>
+        </section>
+
+        <!-- 5. Fifth Phase: Special Health Examination -->
+        <section class="section-card">
+            <h3 class="text-2xl font-extrabold text-[#004d40] mb-4 border-b-2 pb-2">५. पाँचौँ चरण: विशेष स्वास्थ्य परीक्षण</h3>
+            <p class="mb-4 text-gray-700 text-sm sm:text-base">
+                सशस्त्र प्रहरी सेवा आयोगद्वारा तोकिएको चिकित्सक तथा अस्पतालबाट निम्नानुसारको परीक्षण गरिनेछ :
+            </p>
+            <ul class="list-disc ml-6 text-base sm:text-lg">
+                <li>Blood (HB, TC, DC, ALB, SUG, M/E)</li>
+                <li>Chest (X-ray report), Tuberculosis (TB)</li>
+                <li>Serum Creatinine</li>
+                <li>Urine Routine</li>
+                <li>HIV, HbsAg, VDRL</li>
+                <li>Anti HCV</li>
+                <li>Drug of Abuse (DoA) Test</li>
+                <li>Urine Pregnancy Test (महिला उम्मेदवारका लागि मात्र)</li>
+            </ul>
+            <div class="bg-green-100 border-l-4 border-green-500 text-green-800 p-4 mt-6 rounded-lg text-sm sm:text-base font-medium">
+                **नोट:** पाँचौँ चरणको विशेष स्वास्थ्य परीक्षणबाट छनौट भएका उम्मेदवारहरूलाई मात्र छैटौँ चरणको अन्तर्वार्ता परीक्षामा सम्मिलित गराइनेछ ।
+            </div>
+        </section>
+
+        <!-- 6. Sixth Phase: Interview -->
+        <section class="section-card">
+            <h3 class="text-2xl font-extrabold text-[#004d40] mb-4 border-b-2 pb-2">६. छैटौँ चरण: अन्तर्वार्ता परीक्षा</h3>
+            <p class="text-gray-700 text-base sm:text-lg">
+                अन्तर्वार्ता परीक्षा सशस्त्र प्रहरी सेवाको पदमा नियुक्ति र बढुवा गर्दा अपनाउनुपर्ने सामान्य सिद्धान्त (चौंथो संशोधनसहित) **२०६४ को दफा ३८** अनुसार सञ्चालन गरिने छ ।
+            </p>
+        </section>
+
+        <!-- Final Notes -->
+        <div class="mt-8 p-6 bg-gray-800 text-white rounded-xl shadow-lg">
+            <h4 class="text-xl font-bold mb-3 border-b border-gray-600 pb-2">अन्तिम महत्त्वपूर्ण बुँदाहरू:</h4>
+            <ul class="list-disc ml-6 space-y-3 text-sm sm:text-base">
+                <li>लिखित परीक्षाको माध्यम भाषा **नेपाली वा अंग्रेजी** अथवा **नेपाली र अंग्रेजी दुवै** हुनेछ ।</li>
+                <li>चरणबद्ध रूपमा प्रारम्भिक शारीरिक परीक्षण, शारीरिक सहिष्णुता परीक्षा, विस्तृत स्वास्थ्य परीक्षण, लिखित परीक्षा, विशेष स्वास्थ्य परीक्षण र अन्तर्वार्ता परीक्षा सञ्चालन गरिनेछ ।</li>
+                <li>छैटौँ चरणको अन्तर्वार्ता समाप्तपश्चात् कुल अङ्कभार रहेको लोकसेवा आयोगबाट सञ्चालित लिखित परीक्षाको प्राप्ताङ्क र अन्तर्वार्ता परीक्षाको प्राप्ताङ्कसमेत जोडेर हुन आउने **जम्मा अङ्कको** आधारमा माग भएको रिक्त पद सङ्ख्याअनुसार सशस्त्र प्रहरी नियमावलीबमोजिम अन्तिम नतिजा प्रकाशन गरिनेछ ।</li>
+                <li>पाठ्यक्रम लागू मिति: **२०७९।०३।१० गते** ।</li>
+            </ul>
+        </div>
+
+    </main>
+
+    <script>
+        // Smooth scrolling for navigation (optional, but good practice for modern web)
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+        
+        // Prevent default browser pinch-zoom behavior for a better mobile experience (as requested)
+        document.addEventListener('gesturestart', function (e) {
+            e.preventDefault();
+        });
+    </script>
+</body>
+</html>
